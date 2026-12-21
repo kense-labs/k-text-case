@@ -2,6 +2,11 @@
 
 All notable changes to `k-text-case` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `fold_str`, `eq_ignore_case`, `to_ascii_lower`, and `to_ascii_upper` to the public API.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

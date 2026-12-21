@@ -12,5 +12,13 @@ fn main() {
     assert(text_case::fold_case("", false, out, indices) == -1 && out[..] == "strasse中文σσi̇");
     var ascii_out = str(""); var ascii_ids: i64[>..] = [];
     assert(text_case::fold_case("Hello WORLD 0123456789 ABCDEF!", false, ascii_out, ascii_ids) == -1 && ascii_out[..] == "hello world 0123456789 abcdef!" && ascii_ids.len == 30);
+
+    var fs = str("");
+    assert(text_case::fold_str("Straße", false, fs) == -1 && fs[..] == "strasse");
+    assert(text_case::eq_ignore_case("Straße", "STRASSE", false));
+    assert(text_case::eq_ignore_case("Hello", "hELLo", false));
+    assert(!text_case::eq_ignore_case("I", "i", true) && text_case::eq_ignore_case("İ", "i", true));
+    var lo = str(""); text_case::to_ascii_lower("AbC123", lo); assert(lo[..] == "abc123");
+    var up = str(""); text_case::to_ascii_upper("AbC123", up); assert(up[..] == "ABC123");
     print("E2E OK");
 }

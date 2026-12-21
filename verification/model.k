@@ -20,4 +20,8 @@ fn main() {
         }
         law(k, valid, rc == -1, ok && out[..] == expected[..] && map.len == count && (valid || rc == (if i >= 7 { 0 } else { texts[i].len }))); k += 1;
     } } }
+    law(k, true, text_case::eq_ignore_case("Straße", "STRASSE", false), text_case::eq_ignore_case("İ", "i", true));
+    var lo = str(""); text_case::to_ascii_lower("AbC", lo);
+    var up = str(""); text_case::to_ascii_upper("AbC", up);
+    law(k + 1, true, lo[..] == "abc", up[..] == "ABC");
 }

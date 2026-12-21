@@ -3,8 +3,12 @@
 建议导入名为 `text_case`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-fold_case(input, options) -> Result
-case_diagnostic(error) -> Diagnostic
+fold_case(src, turkic, out, origins) -> i64
+fold_str(src, turkic, out) -> i64
+eq_ignore_case(a, b, turkic) -> bool
+to_ascii_lower(src, out)
+to_ascii_upper(src, out)
+case_diagnostic(offset) -> const u8[:]
 ```
 
 | 契约 | 含义 |

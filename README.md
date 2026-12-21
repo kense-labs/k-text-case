@@ -21,7 +21,7 @@ Unicode 16.0.0 默认完整大小写折叠及 Turkic 特例，表内含 CaseFold
 Install via the K package manager (`k >= 0.8.5`) with SemVer range resolution:
 
 ```sh
-k add kense-labs/k-text-case --version "^0.2.2"
+k add kense-labs/k-text-case --version "^0.3.0"
 k lock
 k audit
 ```
